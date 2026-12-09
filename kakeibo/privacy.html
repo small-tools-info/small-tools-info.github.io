@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | Kakeibo</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>プライバシーポリシー</h1>
+<p>制定日：2026年12月9日</p>
+
+<p>本ポリシーは、個人用家計簿アプリ「Kakeibo」（以下「本アプリ」）における Google ユーザーデータの取り扱いを定めるものです。本アプリは開発者本人だけが自分の端末上で使用するもので、一般向けには提供していません。</p>
+
+<h2>1. アクセスするデータ</h2>
+<p>本アプリは Google の OAuth 認証により、次の権限だけを使用します。</p>
+<ul>
+  <li><code>https://www.googleapis.com/auth/gmail.readonly</code>（Gmail の読み取り専用）</li>
+</ul>
+<p>この権限で、次の情報を取得します。</p>
+<ul>
+  <li>認証した Google アカウントのメールアドレス（意図したアカウントかを照合するため）</li>
+  <li>ラベルの一覧（読み取り対象のラベルを特定するため）</li>
+  <li>本人が設定した特定のラベルに振り分けられた、クレジットカード会社からの利用通知メール</li>
+</ul>
+<p>上記以外のメールは読み取りません。メールの送信・削除・既読化・ラベル変更は行いません。</p>
+
+<h2>2. 利用目的</h2>
+<p>取得した通知メールから、利用日時・金額・利用先を取り出し、本人の家計簿に記録するためだけに使用します。広告、プロファイリング、販売、その他の目的には使用しません。</p>
+
+<h2>3. 保存場所と保護</h2>
+<ul>
+  <li>家計簿として記録するのは、利用日時・金額・利用先と、重複取込を防ぐためのメッセージ ID です。メール本文そのものは保存しません。</li>
+  <li>データは本人の端末内にだけ保存し、外部のサーバーには保存しません。</li>
+  <li>Google の認証情報（トークン）は、OS が提供する安全な保管領域にだけ保存し、通常のファイルには書き出しません。</li>
+</ul>
+
+<h2>4. 第三者への提供・送信</h2>
+<p>Google ユーザーデータを第三者に販売・提供・送信することはありません。外部の AI サービスや解析サービスにも送信しません。</p>
+<p>なお、通知メールが正規の送信元から届いたものかを確認するため、メールの電子署名（DKIM）の公開鍵を DNS で問い合わせることがあります。このとき送るのは署名のドメイン名と鍵の識別子だけで、メールの本文・金額・利用先は含みません。</p>
+
+<h2>5. Google API サービスのユーザーデータに関するポリシーへの準拠</h2>
+<p>本アプリによる Google API から受け取った情報の使用および他のアプリへの転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>（限定使用の要件を含む）に従います。</p>
+
+<h2>6. データの削除とアクセスの取り消し</h2>
+<p>本アプリへのアクセス権は、Google アカウントの<a href="https://myaccount.google.com/connections">サードパーティのアプリとサービス</a>からいつでも取り消せます。取り消すと本アプリは Gmail を読み取れなくなります。保存済みのデータと認証情報は、本人が端末上から削除することで消去できます。</p>
+
+<h2>7. 改定</h2>
+<p>本ポリシーを変更する場合は、このページを更新し、制定日・改定日を記載します。</p>
+
+<h2>8. 連絡先</h2>
+<p>本ポリシーに関するお問い合わせは、Google の同意画面に表示されるデベロッパーの連絡先までお願いします。</p>
+
+<hr>
+
+<section lang="en">
+<h2>Privacy Policy (English summary)</h2>
+<p>Effective: December 9, 2026</p>
+<p>Kakeibo is a personal household-budget app used only by its developer on their own device; it is not offered to the public.</p>
+<ul>
+  <li><strong>Data accessed:</strong> Using only the <code>gmail.readonly</code> scope, the app reads the authenticated account's email address (to confirm the intended account), the label list, and credit-card notification emails in specific labels set up by the user. It does not send, delete, mark as read, or relabel any email.</li>
+  <li><strong>Use:</strong> Solely to extract the date, amount and merchant of card transactions into the user's own budget. No advertising, profiling, sale, or any other use.</li>
+  <li><strong>Storage:</strong> Extracted transaction details and message IDs are stored only on the user's own device, never on external servers. Email bodies are not stored. OAuth tokens are stored only in the operating system's secure credential storage.</li>
+  <li><strong>Sharing:</strong> Google user data is never sold, shared with, or transferred to third parties, including AI or analytics services. To verify DKIM signatures, the app may query DNS for the signing domain and key selector only.</li>
+  <li><strong>Limited Use:</strong> Kakeibo's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+  <li><strong>Revocation and deletion:</strong> Access can be revoked at any time from <a href="https://myaccount.google.com/connections">Google Account &gt; Third-party apps &amp; services</a>. Stored data and credentials can be deleted from the device by the user.</li>
+  <li><strong>Contact:</strong> The developer contact shown on the Google consent screen.</li>
+</ul>
+</section>
+
+<footer>
+  <a href="index.html">Kakeibo トップ / Home</a>
+</footer>
+</body>
+</html>
